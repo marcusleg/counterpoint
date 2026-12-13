@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     # Supported are the current Fedora release and the one before it. Built on the older of the
     # two, so the package installs on both; move this up when a new Fedora is released.
-    container: fedora:43
+    container: fedora:44
     steps:
       - name: Install GTK and a C compiler
         run: >-

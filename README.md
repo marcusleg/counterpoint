@@ -37,7 +37,7 @@ x86_64:
   network but sees only the files you open, save, drop on the editor or open from a file
   manager.
 
-- An **RPM** for the current Fedora release and the one before it (Fedora 44 and 43):
+- An **RPM** for the current Fedora release and the one before it (Fedora 45 and 44):
 
   ```sh
   sudo dnf install ./counterpoint-<version>-1.x86_64.rpm
@@ -117,7 +117,7 @@ containers.
 
 `.github/workflows/release.yml` then builds the Flatpak bundle (from
 `build-aux/de.marcusleg.Counterpoint.yml`, in Flathub's GNOME 51 build container) and the RPM
-(with `cargo generate-rpm` and the metadata in `Cargo.toml`, in a Fedora 43 container) and
+(with `cargo generate-rpm` and the metadata in `Cargo.toml`, in a Fedora 44 container) and
 attaches both to a new release. The RPM is built on the older of the two supported Fedora
 releases so that it installs on both; when a new Fedora is released, move that container up.
 A version with a suffix such as `0.2.0-rc.1` becomes a pre-release. Running the workflow by
