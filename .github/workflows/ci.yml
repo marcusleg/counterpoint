@@ -75,7 +75,7 @@ jobs:
     # Deliberately the older of the two supported Fedora releases, like the RPM build in
     # release.yml, so that the app keeps working on it while users move to the newer one. Move
     # both up together when a new Fedora is released, not before.
-    container: fedora:43
+    container: fedora:44
     env:
       # The toolchain and the crate cache live under world-traversable paths instead of
       # /root, so they are reachable from the unprivileged account that runs the tests below.
